@@ -1,0 +1,12 @@
+[
+  {"id": "dc_texas", "name": "Dallas, USA", "lat": 32.7767, "lon": -96.7970, "water_stress_index": 0.85, "base_latency_ms": 20},
+  {"id": "dc_phoenix", "name": "Phoenix, USA", "lat": 33.4484, "lon": -112.0740, "water_stress_index": 0.95, "base_latency_ms": 35},
+  {"id": "dc_iceland", "name": "Reykjavik, Iceland", "lat": 64.1466, "lon": -21.9426, "water_stress_index": 0.10, "base_latency_ms": 110},
+  {"id": "dc_ireland", "name": "Dublin, Ireland", "lat": 53.3498, "lon": -6.2603, "water_stress_index": 0.25, "base_latency_ms": 85},
+  {"id": "dc_sweden", "name": "Lulea, Sweden", "lat": 65.5848, "lon": 22.1567, "water_stress_index": 0.05, "base_latency_ms": 120},
+  {"id": "dc_tokyo", "name": "Tokyo, Japan", "lat": 35.6762, "lon": 139.6503, "water_stress_index": 0.40, "base_latency_ms": 140},
+  {"id": "dc_sydney", "name": "Sydney, Australia", "lat": -33.8688, "lon": 151.2093, "water_stress_index": 0.70, "base_latency_ms": 160},
+  {"id": "dc_bangalore", "name": "Bengaluru, India", "lat": 12.9716, "lon": 77.5946, "water_stress_index": 0.90, "base_latency_ms": 25},
+  {"id": "dc_frankfurt", "name": "Frankfurt, Germany", "lat": 50.1109, "lon": 8.6821, "water_stress_index": 0.30, "base_latency_ms": 90},
+  {"id": "dc_chile", "name": "Santiago, Chile", "lat": -33.4489, "lon": -70.6693, "water_stress_index": 0.80, "base_latency_ms": 150}
+]
